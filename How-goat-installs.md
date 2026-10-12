@@ -1,4 +1,4 @@
-# How Goat Installs
+# How goat installs
 
 `./install.sh` links each part of the repo into place, so the repo stays the
 single place to edit. Keep it where you cloned it. Re-running it is safe.
@@ -6,7 +6,7 @@ single place to edit. Keep it where you cloned it. Re-running it is safe.
 | Folder | What it is | Linked to |
 |---|---|---|
 | `theme/` | Palette, wallpapers, lock-screen logo, icon set name | `~/.config/omarchy/themes/goat` |
-| `icons/` | `build.py` draws the Goat-Cream folder icons (Yaru for the rest) | `~/.local/share/icons/Goat-Cream` |
+| `icons/` | `build.py` draws the goat-cream folder icons (Yaru for the rest) | `~/.local/share/icons/goat-cream` |
 | `daynight/` | Swaps each wallpaper for its night twin at sunset | run by the hooks |
 | `harmony/` | Themes Zen and GTK apps from the active palette | run by the hooks |
 | `hooks/` | `post-boot` starts the wallpaper daemon; `theme-set` reruns harmony and daynight | `~/.config/omarchy/hooks/*.d/goat` |
